@@ -17,6 +17,3 @@
 [submodule "dpcR"]
 	path = dpcR
 	url = https://github.com/michbur/dpcr
-[submodule "signalHsmm"]
-	path = signalHsmm
-	url = https://github.com/michbur/signalhsmm
